@@ -64,3 +64,32 @@
   <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
   <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
 </p>
+
+---
+
+## 🚀 Projets Phares
+
+### 1. Projets publics
+
+| Projet | Description | Stack |
+| :--- | :--- | :--- |
+| **[InfraControle](https://github.com/siddick369-sys/InfraControle)** | Plateforme NOC de supervision agentless (SSH/SNMP), auto-remédiation Linux/Windows et diagnostic IA. | `Python` `Django` `Celery` `Redis` `Docker` |
+| **[Projet-Integration-honeypot](https://github.com/siddick369-sys/Projet-Integration-honeypot)** | Intégration de honeypots et supervision sécurité (Cowrie / Wazuh) pour l'analyse des menaces réseau. | `Cybersécurité` `Cowrie` `Wazuh` |
+| **[iutConnect-](https://github.com/siddick369-sys/iutConnect-)** | Plateforme web de parrainage et d'événements étudiants de l'IUT. | `Python` `Django` `HTML/CSS` |
+| **[Tasflow](https://github.com/siddick369-sys/Tasflow)** | Application mobile de planification et de gestion de tâches. | `Kotlin` `Android` |
+| **[Pathfinder](https://github.com/siddick369-sys/Pathfinder)** | Plateforme intelligente d'orientation, d'évaluation de compétences et de suivi de parcours. | `Python` `Django` |
+| **[signalement](https://github.com/siddick369-sys/signalement)** | Application mobile de signalement et suivi d'incidents avec synchronisation hors ligne. | `Flutter` `Dart` |
+| **[smart-monitor](https://github.com/siddick369-sys/smart-monitor)** | Moteur léger de surveillance système et détection d'anomalies. | `Python` |
+| **[OIBSIP](https://github.com/siddick369-sys/OIBSIP)** | Projets Web Development & Design réalisés lors du stage Oasis Infobyte. | `TypeScript` `Python` |
+
+### 2. Autres projets phares *(dépôts privés — présentation / accès sur demande)*
+
+| Projet | Visibilité | Aperçu |
+| :--- | :---: | :--- |
+| **Billet-parranaige** | `Privé` | Projet privé — présentation / accès sur demande. |
+
+### 3. Collaborations marquantes
+
+- `AlexisBidjebele237/App-Parrainage-IUT`
+- `AlexisBidjebele237/Carte-Scolaire-Generateur`
+- `Hackil07/Djangou-solution`
