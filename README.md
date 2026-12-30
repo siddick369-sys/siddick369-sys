@@ -93,3 +93,36 @@
 - `AlexisBidjebele237/App-Parrainage-IUT`
 - `AlexisBidjebele237/Carte-Scolaire-Generateur`
 - `Hackil07/Djangou-solution`
+
+---
+
+## 📊 Statistiques GitHub
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siddick369-sys&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siddick369-sys&theme=default" />
+  <img alt="Statistiques GitHub" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=siddick369-sys&theme=default" height="165" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=siddick369-sys&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=siddick369-sys&theme=default" />
+  <img alt="Langages principaux" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=siddick369-sys&theme=default" height="165" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=siddick369-sys&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=f8fafc&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=siddick369-sys&hide_border=true&background=ffffff&ring=2563eb&fire=2563eb&currStreakLabel=0f172a&sideLabels=334155&currStreakNum=0f172a&sideNums=0f172a" />
+  <img alt="Streak GitHub" src="https://streak-stats.demolab.com/?user=siddick369-sys&hide_border=true&background=ffffff&ring=2563eb&fire=2563eb&currStreakLabel=0f172a&sideLabels=334155&currStreakNum=0f172a&sideNums=0f172a" height="165" />
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+  <sub>📫 Ouvert aux collaborations, stages et missions freelance en Full-Stack, DevOps & Cybersécurité · Ngaoundéré, Cameroun</sub>
+</div>
